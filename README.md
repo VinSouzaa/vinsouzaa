@@ -1,39 +1,78 @@
-# 👋 Olá! Hello!  
 
-👨‍🎓 **Education & Early Career**  
-I started my journey at the *Instituto Federal de Ciência e Tecnologia (IFSP)*, where I completed a **Technical Degree in Industrial Automation** integrated with high school. This program introduced me to exciting fields like **electricity**, **electronics**, **programming**, and **pneumatics**. 🚀  
+# Hi there, I'm Vinícius! 👋
 
-🔭 During this time, I volunteered for a **scientific initiation project** in **Radio Astronomy** and developed experimental guides to encourage this practice.  
+**Biomedical Informatics | Software Development | Data Science | Bioinformatics**
 
----
+I am a Biomedical Informatics graduate from the University of São Paulo (USP), Brazil, with a background in Industrial Automation and a strong interest in technology, programming, and data-driven solutions.
 
-🎓 **Higher Education & Current Studies**  
-Currently, I am studying **Biomedical Informatics** at the *University of São Paulo (USP)*. 🧬💻 This program combines **informatics** and **programming** with **biological sciences**, perfectly aligning with my passion for innovation and problem-solving.  
+My experience combines scientific research, computational methods, and software development to solve real-world problems. I enjoy transforming complex data into meaningful insights and developing tools that make technical workflows more efficient, automated, and reproducible.
 
-🔬 I’m involved in a **scientific initiation project** focused on **genomic sequencing of parasites**, which aligns with my growing interest in **bioinformatics** and **data analysis**.  
+## About me
 
----
+- 🎓 Bachelor's degree in Biomedical Informatics — University of São Paulo (USP).
+- ⚙️ Technical degree in Industrial Automation — Federal Institute of São Paulo (IFSP).
+- 🧬 Two years of research experience in Translational Bioinformatics.
+- 🌍 International academic experience in Italy.
+- 🏆 Best undergraduate thesis presentation award in Bioinformatics and Genomic Medicine.
+- 💻 Interested in software development, data science, automation, and open-source projects.
+- 📚 Committed to continuous learning and professional development.
 
-🎯 **Future Goals**  
-- 🌍 Study abroad and grow academically and professionally.  
-- 🔬 Deepen my expertise in **bioinformatics** and **data analysis**.  
-- 🚀 Bridge the gap between technology and biological sciences while contributing to impactful projects.  
-- 💡 Potentially start my own business to help solve real-world challenges.  
+## Technical Skills
 
----
+### Programming & Scripting
 
-Thanks for stopping by! Feel free to connect with me here. 😊
+![Python](https://img.shields.io/badge/Python-2D3748?style=for-the-badge&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-2D3748?style=for-the-badge&logo=r&logoColor=white)
+![C++](https://img.shields.io/badge/C++-2D3748?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-2D3748?style=for-the-badge&logo=gnubash&logoColor=white)
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Rafa-Js" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg">
-  <img align="center" alt="Rafa-Js" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg">
-  <img align="center" alt="Rafa-Js" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg">
-  </div>
+### Tools & Technologies
 
- <p><p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=vinsouzaa&show_icons=true&locale=en&layout=compact&langs_count=5" alt="vinsouzaa" /></p></p>
+![Linux](https://img.shields.io/badge/Linux-2D3748?style=for-the-badge&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-2D3748?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-2D3748?style=for-the-badge&logo=github&logoColor=white)
 
- 
-<div><br><br><br><br><br><br><br>
-  <a href = "mailto:vinicius-souza@usp.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/vin%C3%ADcius-souza-54927a1ba/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+### Areas of Expertise & Interest
+
+- Software development and scripting
+- Data analysis and visualization
+- Process automation
+- Bioinformatics and genomics
+- Computational pipelines
+- Scientific computing
+- Open-source software
+
+## Research Experience
+
+During my undergraduate studies, I worked with genomic sequencing and computational analysis of parasites, integrating short-read and long-read sequencing technologies.
+
+My research experience includes:
+
+- Genome assembly and polishing
+- Genomic variant calling
+- Functional annotation
+- Taxonomic classification
+- Genomic data visualization
+- Development and automation of bioinformatics workflows
+
+## Current Projects
+
+I am currently focused on transforming research scripts into reusable, documented, and accessible open-source tools.
+
+My ongoing interests include genomic data visualization, automation of computational workflows, and the development of software solutions for scientific and general-purpose applications.
+
+## GitHub Stats
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vinsouzaa&show_icons=true&hide_border=true&bg_color=00000000&title_color=81B29A&icon_color=81B29A&text_color=808080" alt="GitHub statistics"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinsouzaa&layout=compact&hide_border=true&bg_color=00000000&title_color=81B29A&text_color=808080" alt="Most used languages"/>
 </div>
+
+## Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-81B29A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vin%C3%ADcius-souza-54927a1ba/)
+[![Email](https://img.shields.io/badge/Email-81B29A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinicius7souza9@gmail.com)
+
+---
+
+*Building solutions at the intersection of technology, data, and science.*
