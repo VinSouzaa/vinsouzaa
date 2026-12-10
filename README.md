@@ -63,7 +63,7 @@ My ongoing interests include genomic data visualization, automation of computati
 
 ## Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-81B29A?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/vinicius-de-souza-oliveira-54927a1ba)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-81B29A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-de-souza-oliveira-54927a1ba)
 [![Email](https://img.shields.io/badge/Email-81B29A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinicius7souza9@gmail.com)
 
 ---
