@@ -61,16 +61,9 @@ I am currently focused on transforming research scripts into reusable, documente
 
 My ongoing interests include genomic data visualization, automation of computational workflows, and the development of software solutions for scientific and general-purpose applications.
 
-## GitHub Stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vinsouzaa&show_icons=true&hide_border=true&bg_color=00000000&title_color=81B29A&icon_color=81B29A&text_color=808080" alt="GitHub statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinsouzaa&layout=compact&hide_border=true&bg_color=00000000&title_color=81B29A&text_color=808080" alt="Most used languages"/>
-</div>
-
 ## Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-81B29A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vin%C3%ADcius-souza-54927a1ba/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-81B29A?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/vinicius-de-souza-oliveira-54927a1ba)
 [![Email](https://img.shields.io/badge/Email-81B29A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinicius7souza9@gmail.com)
 
 ---
